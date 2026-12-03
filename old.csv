@@ -436029,3 +436029,10 @@ Timestamp,Server,Players
 2026-12-03 01:18:48,Europe,17
 2026-12-03 01:18:48,Asia,30
 2026-12-03 01:18:48,South America,30
+
+--- RUN AT 2026-12-03 01:25:23 ---
+Timestamp,Server,Players
+2026-12-03 01:25:23,North America,240
+2026-12-03 01:25:23,Europe,17
+2026-12-03 01:25:23,Asia,32
+2026-12-03 01:25:23,South America,25
