@@ -460557,3 +460557,10 @@ Timestamp,Server,Players
 2026-12-21 03:54:18,Europe,14
 2026-12-21 03:54:18,Asia,36
 2026-12-21 03:54:18,South America,6
+
+--- RUN AT 2026-12-21 04:01:04 ---
+Timestamp,Server,Players
+2026-12-21 04:01:04,North America,152
+2026-12-21 04:01:04,Europe,12
+2026-12-21 04:01:04,Asia,50
+2026-12-21 04:01:04,South America,6
