@@ -474557,3 +474557,10 @@ Timestamp,Server,Players
 2027-01-01 04:19:37,Europe,3
 2027-01-01 04:19:37,Asia,60
 2027-01-01 04:19:37,South America,3
+
+--- RUN AT 2027-01-01 04:26:50 ---
+Timestamp,Server,Players
+2027-01-01 04:26:50,North America,75
+2027-01-01 04:26:50,Europe,3
+2027-01-01 04:26:50,Asia,56
+2027-01-01 04:26:50,South America,6
